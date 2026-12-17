@@ -1,3 +1,11 @@
+## Install in Claude Code
+
+Run this in Claude Code to install directly from Blitz.
+
+```text
+/plugin install blitzgraph --marketplace Blitzapps/agent-plugins
+```
+
 ## Plugin packages
 
 | Client | Package |

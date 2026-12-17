@@ -1,0 +1,15 @@
+{
+  "name": "blitzapps",
+  "metadata": {
+    "description": "Connect Claude Code to BlitzGraph to build and host apps."
+  },
+  "owner": {
+    "name": "Blitz"
+  },
+  "plugins": [
+    {
+      "name": "blitzgraph",
+      "source": "./"
+    }
+  ]
+}

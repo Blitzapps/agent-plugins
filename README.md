@@ -16,6 +16,14 @@ The server advertises the tools available for your Space. Reconnect if the permi
 
 [Docs](https://blitzgraph.com/docs) · [Support](mailto:help@blitzgraph.com) · [Privacy](https://blitzgraph.com/legal/privacy) · [Terms](https://blitzgraph.com/legal/terms)
 
+## Install in Claude Code
+
+Run this in Claude Code to install directly from Blitz.
+
+```text
+/plugin install blitzgraph --marketplace Blitzapps/agent-plugins
+```
+
 ## Plugin packages
 
 | Client | Package |

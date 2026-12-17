@@ -68,6 +68,12 @@ await emit(".claude-plugin/plugin.json", {
   termsOfServiceUrl: codex.interface.termsOfServiceURL
 })
 await emit(".mcp.json", { mcpServers: { blitzgraph: { type: "http", url } } })
+await emit(".claude-plugin/marketplace.json", {
+  name: "blitzapps",
+  metadata: { description: "Connect Claude Code to BlitzGraph to build and host apps." },
+  owner: { name: base.author.name },
+  plugins: [{ name: base.name, source: "./" }]
+})
 await emit("README.md", readme + "\n" + await text("source/distributions.md"))
 await emit("assets/marketplace.svg", [
   '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" viewBox="0 0 216 216">',
