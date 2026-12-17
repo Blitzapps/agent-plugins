@@ -1,7 +1,6 @@
 import assert from "node:assert/strict"
-import { resolve } from "node:path"
+import { dirname, resolve } from "node:path"
 import { mkdir } from "node:fs/promises"
-import { dirname } from "node:path"
 import portable from "../source/plugin.json"
 import config from "../source/mcp.json"
 import codex from "../source/codex.json"
@@ -11,7 +10,8 @@ const root = resolve(import.meta.dir, "..")
 const check = Bun.argv.includes("--check")
 const { $schema, ...base } = portable
 const { url, type } = config.mcpServers.blitzgraph
-const repository = "https://github.com/Blitzapps/agent-plugins"
+const owner = "Blitzapps"
+const repository = "https://github.com/" + owner + "/agent-plugins"
 const file = (name: string) => Bun.file(resolve(root, name))
 const logo = "assets/logo.png"
 const skill = "skills/blitzgraph/SKILL.md"
@@ -40,6 +40,18 @@ async function emit(path: string, value: string | Buffer | object) {
     await Bun.write(file(path), data)
   }
 }
+
+await emit("server.json", {
+  $schema: "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  name: "io.github." + owner + "/" + base.name,
+  title: "BlitzGraph",
+  description: base.description.split(". ")[0] + ".",
+  version: base.version,
+  repository: { url: repository, source: "github" },
+  websiteUrl: base.homepage,
+  icons: [{ src: base.homepage + "/brand/mark.png", mimeType: "image/png", sizes: ["720x720"] }],
+  remotes: [config.mcpServers.blitzgraph]
+})
 
 // Cursor accepts a repository root. Each other directory is a standalone package.
 await emit(".cursor-plugin/plugin.json", {
