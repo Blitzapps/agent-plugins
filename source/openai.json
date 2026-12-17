@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "blitzgraph": {
+      "url": "https://blitzgraph.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://blitzgraph.com/api/auth/oauth2/authorize",
+            "tokenUrl": "https://blitzgraph.com/api/auth/oauth2/token",
+            "client": {
+              "mode": "cimd"
+            },
+            "baseScopes": [
+              "mcp"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

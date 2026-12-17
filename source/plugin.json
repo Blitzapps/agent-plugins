@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blitzgraph",
+  "version": "1.0.1",
+  "description": "Idea in, app out: build full apps from the AI agent you already use. One BlitzGraph subscription covers a graph database, frontend builder, authentication, workflow engine and hosting. Designed to reduce token usage when building apps and automations.",
+  "author": {
+    "name": "Blitz",
+    "url": "https://blitzgraph.com"
+  },
+  "homepage": "https://blitzgraph.com",
+  "keywords": [
+    "graph",
+    "database",
+    "backend",
+    "app builder",
+    "workflows",
+    "MCP"
+  ]
+}

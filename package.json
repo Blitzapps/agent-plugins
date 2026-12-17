@@ -1,0 +1,9 @@
+{
+  "name": "blitzgraph-agent-plugins",
+  "private": true,
+  "scripts": {
+    "generate": "bun scripts/generate.ts",
+    "check": "bun scripts/generate.ts --check",
+    "verify:live": "bun scripts/generate.ts --check --live"
+  }
+}

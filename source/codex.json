@@ -1,0 +1,26 @@
+{
+  "description": "Idea in, app out: build full apps from the AI agent you already use. BlitzGraph combines a graph database, a frontend builder, authentication, a workflow engine and hosting in one platform.",
+  "interface": {
+    "displayName": "BlitzGraph",
+    "shortDescription": "Idea in, app out",
+    "longDescription": "Idea in, app out: build full apps from the AI agent you already use. BlitzGraph combines a graph database, a frontend builder, authentication, a workflow engine and hosting in one platform. Connect a Space via MCP to build screens, query related records and automate tasks with the permissions you grant.",
+    "developerName": "Blitz",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read related records",
+      "Manage app data and schemas",
+      "Build workflows"
+    ],
+    "websiteURL": "https://blitzgraph.com",
+    "supportURL": "https://blitzgraph.com/status",
+    "privacyPolicyURL": "https://blitzgraph.com/legal/privacy",
+    "termsOfServiceURL": "https://blitzgraph.com/legal/terms",
+    "defaultPrompt": [
+      "Inspect the current Space and explain how projects and tasks are related.",
+      "Show the open tasks and their owners for a project I select.",
+      "Propose a booking app with a waitlist. Show me the plan before changing data."
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
