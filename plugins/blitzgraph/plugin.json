@@ -15,5 +15,14 @@
     "app builder",
     "workflows",
     "MCP"
-  ]
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "blitzgraph": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

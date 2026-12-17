@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blitzgraph": {
+      "type": "http",
+      "url": "https://blitzgraph.com/mcp"
+    }
+  }
+}

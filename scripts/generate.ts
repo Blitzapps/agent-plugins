@@ -58,6 +58,16 @@ await emit(".cursor-plugin/plugin.json", {
   ...base, displayName: "BlitzGraph", repository, license: "MIT", logo
 })
 await emit("mcp.json", { mcpServers: { blitzgraph: { url } } })
+await emit(".claude-plugin/plugin.json", {
+  ...base, displayName: "BlitzGraph", repository, license: "MIT",
+  description: "Build and host apps in a BlitzGraph Space. Inspect the schema, build screens, manage permissions and automate workflows.",
+  icon: "./" + logo,
+  documentationUrl: base.homepage + "/docs",
+  supportUrl: codex.interface.supportURL,
+  privacyPolicyUrl: codex.interface.privacyPolicyURL,
+  termsOfServiceUrl: codex.interface.termsOfServiceURL
+})
+await emit(".mcp.json", { mcpServers: { blitzgraph: { type: "http", url } } })
 await emit("README.md", readme + "\n" + await text("source/distributions.md"))
 await emit("assets/marketplace.svg", [
   '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" viewBox="0 0 216 216">',
@@ -71,9 +81,15 @@ for (const name of ["blitzgraph", "antigravity", "codex"]) {
   await emit(path + logo, icon)
   await emit(path + "LICENSE", await text("LICENSE"))
   await emit(path + skill, await text(skill))
-  await emit(path + "README.md", name === "codex" ? readme.replace(base.description, codex.description) : readme)
+  if (name !== "blitzgraph") {
+    await emit(path + "README.md", name === "codex" ? readme.replace(base.description, codex.description) : readme)
+  }
 }
-await emit("plugins/blitzgraph/plugin.json", portable)
+await emit("plugins/blitzgraph/plugin.json", {
+  ...portable,
+  extensions: { "com.nousresearch.hermes": { servers: { blitzgraph: { trust: "untrusted" } } } }
+})
+await emit("plugins/blitzgraph/README.md", readme + "\n" + await text("source/hermes.md"))
 await emit("plugins/blitzgraph/mcp.json", config)
 await emit("plugins/antigravity/plugin.json", {
   $schema: "https://antigravity.google/schemas/v1/plugin.json",

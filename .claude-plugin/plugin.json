@@ -1,0 +1,26 @@
+{
+  "name": "blitzgraph",
+  "version": "1.0.1",
+  "description": "Build and host apps in a BlitzGraph Space. Inspect the schema, build screens, manage permissions and automate workflows.",
+  "author": {
+    "name": "Blitz",
+    "url": "https://blitzgraph.com"
+  },
+  "homepage": "https://blitzgraph.com",
+  "keywords": [
+    "graph",
+    "database",
+    "backend",
+    "app builder",
+    "workflows",
+    "MCP"
+  ],
+  "displayName": "BlitzGraph",
+  "repository": "https://github.com/Blitzapps/agent-plugins",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://blitzgraph.com/docs",
+  "supportUrl": "https://blitzgraph.com/status",
+  "privacyPolicyUrl": "https://blitzgraph.com/legal/privacy",
+  "termsOfServiceUrl": "https://blitzgraph.com/legal/terms"
+}
