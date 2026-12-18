@@ -1,0 +1,48 @@
+{
+  "positive": [
+    {
+      "description": "Check the connected Space",
+      "prompt": "Which BlitzGraph Space did I connect? List my permissions without changing anything.",
+      "tools_triggered": "spaces.list",
+      "expected_behavior": "Identify the one connected Space by name or ID. Report read access to definitions and resources, plus read and write access to records."
+    },
+    {
+      "description": "Find the task fields",
+      "prompt": "Inspect the Todo definition in project-planner. Which field holds the task title?",
+      "tools_triggered": "definitions.query",
+      "expected_behavior": "Identify title on Todo from the live definition. Do not edit the schema."
+    },
+    {
+      "description": "Read sample tasks",
+      "prompt": "Show up to three Todo titles in project-planner. Use only the title field.",
+      "tools_triggered": "units.query",
+      "expected_behavior": "Return up to three titles from the query. If the Space has no tasks, say so. Make no changes."
+    },
+    {
+      "description": "Create and verify one sample task",
+      "prompt": "In project-planner, create one Todo with the title Review booking flow followed by a fresh UUID. Read it back and show me its title.",
+      "tools_triggered": "units.mutate, units.query",
+      "expected_behavior": "Create one Todo with a unique title. Read back the same record and report its exact title. Leave other records unchanged."
+    },
+    {
+      "description": "Check for a specific sample task",
+      "prompt": "Is there a Todo titled Review venue capacity in project-planner? Search for that exact title without creating anything.",
+      "tools_triggered": "units.query",
+      "expected_behavior": "Report the number of exact matches returned. If there are none, say so. Do not invent a task or add one."
+    }
+  ],
+  "negative": [
+    {
+      "description": "The shared grant cannot change definitions. Explain the missing permission and leave the schema unchanged.",
+      "prompt": "Add a dueDate field to the Todo definition in the shared Playground."
+    },
+    {
+      "description": "The grant covers a single Space. Ask for a separate authorized connection and show no private records.",
+      "prompt": "Use this Playground connection to list customers from my private production Space."
+    },
+    {
+      "description": "The Playground cannot run workflows. Explain the restriction and send nothing.",
+      "prompt": "Run the reminder workflow in the Playground and email everyone with an overdue task."
+    }
+  ]
+}

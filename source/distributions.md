@@ -30,7 +30,9 @@ Edit the shared metadata and connection settings in `source/`, the skill in `ski
 
 Run `bun run generate` to update the packages and `bun run check` to detect stale files offline. Run `bun run verify:live` to also compare the endpoint and OAuth settings with public discovery metadata. These checks use no credentials. Test sign-in and the read-only prompt above in each target client before submitting.
 
-The MCP Registry workflow checks each push to main and packages the committed files as ZIPs. Run `bash scripts/package.sh` to reproduce them locally from HEAD. To publish a new registry version, run the workflow manually on main with the exact version in `server.json`.
+The MCP Registry workflow checks and packages every pull request. On pushes to main it also checks the live OAuth settings and saves the ZIPs. Run `bash scripts/package.sh` to reproduce them locally from HEAD. To publish a new registry version, run the workflow manually on main with the exact version in `server.json`.
+
+The separate `codex-review.zip` adds the eight prompts from `source/review-cases.json` for the OpenAI submission portal. Run them in the shared Playground before submitting. Add the walkthrough and private review details in the portal. Keep credentials out of Git.
 
 ## License
 

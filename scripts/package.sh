@@ -13,6 +13,8 @@ for client in claude cursor; do
     ".$client-plugin/plugin.json" "$mcp" skills/blitzgraph assets/logo.png LICENSE README.md
 done
 
+bun scripts/review.ts
+
 cd dist
-sha256sum antigravity.zip blitzgraph.zip claude.zip codex.zip cursor.zip > SHA256SUMS
+sha256sum antigravity.zip blitzgraph.zip claude.zip codex.zip codex-review.zip cursor.zip > SHA256SUMS
 sha256sum -c SHA256SUMS
