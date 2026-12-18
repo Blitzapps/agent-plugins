@@ -16,7 +16,7 @@ const extension = (manifest.extensions ??= {})["com.openai"] ??= {}
 extension.review = { ...extension.review, test_cases: cases }
 extension.publication = {
   ...extension.publication,
-  release_notes: `BlitzGraph ${manifest.version} connects one Space through OAuth. Inspect definitions and query or edit records according to the permissions granted.`
+  release_notes: `BlitzGraph ${manifest.version} supports one or more Spaces per OAuth approval. Use spaces.list to check permissions and pass spaceId on each Space-specific call when multiple Spaces are connected. Playground remains single-Space.`
 }
 
 // Only the review ZIP gets test cases. Keep the public Codex install unchanged.
