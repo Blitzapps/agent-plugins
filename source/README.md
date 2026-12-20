@@ -5,7 +5,7 @@ Idea in, app out: build full apps from the AI agent you already use. One BlitzGr
 ## Connect
 
 1. Enable the plugin or add `https://blitzgraph.com/mcp` as a remote MCP server with Streamable HTTP.
-2. Sign in through OAuth and approve one or more Spaces. Your client must support Client ID Metadata Documents (CIMD).
+2. Sign in through OAuth and approve one Space or select several when offered. Your client must support Client ID Metadata Documents (CIMD).
 3. Ask “Which Spaces can I access? Show my permissions for each without changing data.”
 
 ## Build an app
