@@ -19,7 +19,7 @@
   "displayName": "BlitzGraph",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Show the name and permissions of my connected BlitzGraph Space.",
+    "List my connected BlitzGraph Spaces and permissions for each.",
     "Inspect my BlitzGraph schema and propose a booking app with a waitlist. Do not write anything yet."
   ]
 }

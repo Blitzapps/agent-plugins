@@ -101,7 +101,7 @@ await emit("plugins/antigravity/plugin.json", {
   $schema: "https://antigravity.google/schemas/v1/plugin.json",
   ...base, displayName: "BlitzGraph", logo,
   suggestedPrompts: [
-    "Show the name and permissions of my connected BlitzGraph Space.",
+    "List my connected BlitzGraph Spaces and permissions for each.",
     "Inspect my BlitzGraph schema and propose a booking app with a waitlist. Do not write anything yet."
   ]
 })
